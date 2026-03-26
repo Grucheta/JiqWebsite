@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Next.js build
+.next/
+out/
+
+# Testing
+coverage/
+
+# Environment files
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug
+npm-debug.log*

@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Poster Bodoni BT — place your font files in /public/fonts/ */
+@font-face {
+  font-family: "Poster Bodoni BT";
+  src: url("/fonts/PosterBodoniBT-Roman.woff2") format("woff2"),
+       url("/fonts/PosterBodoniBT-Roman.woff") format("woff"),
+       url("/fonts/PosterBodoniBT-Roman.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal;
+  }
+}
